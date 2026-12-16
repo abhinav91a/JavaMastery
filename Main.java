@@ -9,6 +9,9 @@ public class Main {
 
         Roman roman = new Roman();
         System.out.println("Roman to Integer: " + roman.RomanToInt("III"));
+
+        Palindrome palindrome = new Palindrome();
+        System.out.println("Is Palindrome: " + palindrome.isPalindrome(121));
     }
 }
 
